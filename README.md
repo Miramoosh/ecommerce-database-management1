@@ -104,10 +104,4 @@ The query files show how to answer questions such as:
 - Connect the schema to a Java Spring Boot REST API.
 - Add automated tests and a larger generated dataset for query-performance experiments.
 
-## Author
 
-Add your name and GitHub profile here before publishing.
-
-## License
-
-This project is shared for learning and portfolio demonstration. Add a license file if you want to specify reuse permissions.
